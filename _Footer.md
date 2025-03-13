@@ -1,1 +1,1 @@
-_Nothing but practicing more._
+_Nothing less than practicing._
