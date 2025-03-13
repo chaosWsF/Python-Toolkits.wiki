@@ -6,5 +6,3 @@
     - [Video Scrapper](./Video-Scrapper)
     - [Image Scrapper](./Image-Scrapper)
 - [FAQs](./FAQs)
-
-## Getting Started
