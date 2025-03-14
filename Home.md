@@ -1,5 +1,6 @@
 ## Table of Contents
 
+- [Setup](./Setup)
 - [Password Generator](./Password-Generator)
 - [Media Scrapper](./Media-Scrapper)
     - [Instagram Scrapper](./Instagram-Scrapper)
