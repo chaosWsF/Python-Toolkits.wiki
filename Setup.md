@@ -1,5 +1,3 @@
-# Setup Guide
-
 ## Python Environment
 - Install `Python>=3.9`.
 - Use `requirements.txt` for Python packages:
