@@ -1,3 +1,7 @@
+## Setup
+1. Run `get_secret_key.py` to generate a key.
+2. Create `.env` with:
+
 ## Using yt-dlp+aria2c for m3u8
 
 `yt-dlp <m3u8_URL> --downloader aria2c --downloader-args "-c -j 8 -x 1"`
