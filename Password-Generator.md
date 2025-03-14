@@ -1,4 +1,4 @@
-# Agruments
+## Agruments
 
 - `--length` length of the password (default is 16)
 - `--lowercase` include lowercase letters
