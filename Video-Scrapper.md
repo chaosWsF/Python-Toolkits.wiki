@@ -1,6 +1,12 @@
 ## Setup
+
 1. Run `get_secret_key.py` to generate a key.
 2. Create `.env` with:
+   ```
+   FLASK_SECRET_KEY=your_key_here
+   FLASK_PORT=5000
+   ```
+3. Run: `python video_scrapper/app.py`
 
 ## Using yt-dlp+aria2c for m3u8
 
