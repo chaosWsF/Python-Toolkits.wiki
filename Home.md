@@ -6,5 +6,5 @@
     - [Instagram Scrapper](./Instagram-Scrapper)
     - [Video Scrapper](./Video-Scrapper)
     - [Image Scrapper](./Image-Scrapper)
-    - [Requirements Generator](./Requirements-Generator)
-- [FAQs](./FAQs)
+- [Requirements Generator](./Requirements-Generator)
+
