@@ -13,7 +13,7 @@
 
 - Use `img2pdf` to convert images into PDFs.
 - Images are saved to a local directory.
-- `Pillow`
+- `Pillow`, for example `img2pdf.py`
 
 ### Error Handling and Logging
 
