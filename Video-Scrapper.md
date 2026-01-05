@@ -8,6 +8,34 @@
    ```
 3. Run: `python video_scrapper/app.py`
 
+## About yt-dlp
+
+### Update
+
+If you install it with pip, then 
+
+```bash
+pip install -U "yt-dlp[default]"
+```
+
+### Usage Examples
+
+Embed subtitles: 
+
+```bash
+yt-dlp -f "bestvideo+bestaudio" --merge-output-format mp4 --embed-subs --sub-langs en <URL>
+```
+
+- `--embed-subs`: Downloads the subtitles (if available) and embeds them into the final MP4 file during merging. The separate subtitle file is automatically deleted afterward (clean and efficient).
+- `--sub-langs en`: Specifies English subtitles. Change to your preferred language code (e.g., `fr` for French, `de` for German). Use `--sub-langs all` for all available languages, or `--sub-langs "en,fr"` for multiple.
+- `-f "bestvideo+bestaudio" --merge-output-format mp4`: Forces FFmpeg to remux (not re-encode) into MP4 where possible, or fall back gracefully.
+
+For auto CC, 
+
+```bash
+yt-dlp -f "bestvideo+bestaudio" --merge-output-format mp4 --embed-subs --write-auto-subs --sub-langs en <URL>
+```
+
 ## Using yt-dlp+aria2c for m3u8
 
 `yt-dlp <m3u8_URL> --downloader aria2c --downloader-args "-c -j 16 -x 16"`
