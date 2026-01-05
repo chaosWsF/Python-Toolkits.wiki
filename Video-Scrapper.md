@@ -15,7 +15,7 @@
 If you install it with pip, then 
 
 ```bash
-pip install -U "yt-dlp[default]"
+pip install -U "yt-dlp[default,curl-cffi]"
 ```
 
 ### Usage Examples
