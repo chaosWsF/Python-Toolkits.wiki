@@ -27,7 +27,7 @@ yt-dlp -f "bestvideo+bestaudio" --merge-output-format mp4 --embed-subs --sub-lan
 ```
 
 - `--embed-subs`: Downloads the subtitles (if available) and embeds them into the final MP4 file during merging. The separate subtitle file is automatically deleted afterward (clean and efficient).
-- `--sub-langs en`: Specifies English subtitles. Change to your preferred language code (e.g., `fr` for French, `de` for German). Use `--sub-langs all` for all available languages, or `--sub-langs "en,fr"` for multiple.
+- `--sub-langs en`: Specifies English subtitles. Change to your preferred language code (e.g., `fr` for French, `de` for German). Use `--sub-langs all` for all available languages, or `--sub-langs "en,fr,zh-CN"` for multiple.
 - `-f "bestvideo+bestaudio" --merge-output-format mp4`: Forces FFmpeg to remux (not re-encode) into MP4 where possible, or fall back gracefully.
 
 For auto CC, 
