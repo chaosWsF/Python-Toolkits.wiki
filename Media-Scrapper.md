@@ -8,3 +8,14 @@ _Under development_
   ```bash
   ffmpeg -i clip.mp4 -vf "fps=10,scale=320:-1:flags=lanczos,split[s0][s1];[s0]palettegen[p];[s1][p]paletteuse" -loop 0 output.gif
   ``` 
+
+**Convert mkv into mp4**:
+```bash
+ffmpeg -i "yourfile.mkv" -c:v libx264 -preset medium -crf 23 -c:a aac "output.mp4"
+```
+
+**Combine video and audio**:
+```bash
+ffmpeg -i "input_video.mp4" -i "input_audio.mp3" -c:v copy -c:a aac -map 0:v:0 -map 1:a:0 "output.mp4"
+```
+
