@@ -9,9 +9,15 @@ _Under development_
   ffmpeg -i clip.mp4 -vf "fps=10,scale=320:-1:flags=lanczos,split[s0][s1];[s0]palettegen[p];[s1][p]paletteuse" -loop 0 output.gif
   ``` 
 
-**Convert mkv into mp4**:
+**Convert Apple unsupported format into mp4**:
 ```bash
 ffmpeg -i "yourfile.mkv" -c:v libx264 -preset medium -crf 23 -c:a aac "output.mp4"
+```
+
+The H.264 codec requires dimensions that are divisible by 2, and if your video has an odd height or width, 
+
+```bash
+ffmpeg -i input.webm -vf "pad=1374:848:0:0" -c:v libx264 -c:a aac output.mp4
 ```
 
 **Combine video and audio**:
