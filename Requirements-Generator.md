@@ -1,7 +1,7 @@
 Scripts to maintain a unified `requirements.txt` from Conda and platform-specific dependencies.
 
 ## Prerequisites
-- Python 3.9+
+- Python 3.10+
 - Install dependencies:
   ```bash
   pip install pyyaml packaging

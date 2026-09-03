@@ -1,5 +1,5 @@
 ## Python Environment
-- Install `Python>=3.9`.
+- Install `Python>=3.10`.
 - Use `requirements.txt` for Python packages:
   ```bash
   pip install -r requirements.txt
